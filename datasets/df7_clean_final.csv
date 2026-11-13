@@ -1,0 +1,1264 @@
+Default or not,Age,Gender,Weight,HIV_Status,DiabetesStatus,TypeOfCase,SiteOfDisease,Inter-state/Inter-district enrollment,Microbiologically_Confirmed,KeyPopulation,urban_rural_background,BankDetailsAdded
+0,22,Male,55.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Female,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,30,Female,42.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,44,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,52,Male,57.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Male,32.0,Negative,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Transgender,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,46,Female,52.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,78,Female,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,29,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,65.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,8,Male,19.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Male,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,53.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,48,Female,45.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,85.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Male,53.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,30,Female,41.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Female,30.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,52.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,30,Female,37.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,45.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,49.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,6,Male,13.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,1,Male,6.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Not Applicable,rural,Unknown
+1,21,Female,37.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,57.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,56,Female,60.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Female,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Female,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,37,Male,47.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Male,32.0,Positive,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,55,Male,30.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+0,44,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,48,Female,39.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,47,Male,67.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,49,Female,56.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Male,90.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,0,Not Applicable,urban,Unknown
+0,19,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,86.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,42,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Female,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,61,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,52,Male,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,30,Male,54.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Male,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,38,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,17.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,86,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,48,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,72.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Female,40.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Male,71.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,30.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,36,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,36,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,2,Male,11.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Female,61.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,67,Male,37.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,38,Female,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,65,Male,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,31.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,46.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Male,59.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,39,Female,75.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,9,Female,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Female,64.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,65,Male,50.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Female,35.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,72.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,38,Male,41.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Male,95.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Not Applicable,rural,Unknown
+0,27,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,32,Female,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,100.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,57.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,44,Male,53.0,Positive,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,41.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,6,Female,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,57,Male,58.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,32,Female,45.0,Unknown,Unknown,PMDT,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Female,68.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Female,20.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Male,50.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,35,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,5,Male,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,50,Male,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,32.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,29,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,7,Male,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,42.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,32.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Male,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,56,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,46,Female,46.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,56,Male,70.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Male,52.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,60,Male,84.0,Negative,Diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,12,Female,25.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Female,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,12,Male,8.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,62,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,57.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,37.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Female,58.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,38.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Female,39.0,Unknown,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,25,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,7,Female,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,39,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,25.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,55,Female,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,60.0,Unknown,Unknown,New,Extra Pulmonary,Inter-State,0,Not Applicable,urban,Unknown
+1,50,Female,45.0,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,42,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,69,Female,30.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,57,Male,155.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,84.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,28.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,64,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Female,31.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,25,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Female,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,47,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Female,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Male,95.0,Negative,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,,Unknown,Unknown,New,Unknown,Inter-State,1,Not Applicable,urban,Unknown
+1,5,Male,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Female,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Female,12.0,Unknown,Unknown,Unknown,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,89,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Not Applicable,urban,Unknown
+0,24,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,35,Female,100.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Male,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Female,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,75,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,84,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,9,Male,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,47.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Male,45.0,Positive,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,42,Female,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,45.0,Unknown,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Male,42.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,52,Male,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,48,Male,58.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,79,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Male,54.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Male,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Female,64.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,26.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Male,48.0,Negative,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,73,Male,35.0,Negative,Unknown,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Female,49.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,35.0,Negative,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,31,Female,59.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,62,Male,,Negative,Diabetic,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,35.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,62,Male,42.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Female,45.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,48.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,42,Female,56.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,55.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,28,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,48,Male,55.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,65.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,71,Female,51.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Female,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,50,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Female,35.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,34.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Male,25.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,49,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,36.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,49,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Male,19.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,9,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,80.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,45,Male,75.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,15,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,30,Female,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Female,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,46.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,8,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Female,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,8,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,45.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,65,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,66,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,24,Female,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,71,Male,64.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,61,Female,61.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Male,50.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,41.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Male,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Male,50.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,44.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,24,Female,52.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,40.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,,Negative,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,11,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,10,Female,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,61.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,32.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,69,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Male,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,46,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,51,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Male,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,65,Male,64.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Female,39.0,Unknown,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,37.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Male,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Male,80.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,47,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Female,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Female,20.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,45,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,45,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,40,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Female,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,48,Male,45.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,48,Male,12.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,40,Female,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,45.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,71,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,57,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Female,37.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,56,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Male,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,71,Male,64.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,55,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,41,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,35,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Male,67.0,Unknown,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,50.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Female,41.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,26.0,Unknown,Unknown,Retreatment: Recurrent,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Female,57.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,26.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Male,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,48.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,7,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,40,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,68,Female,46.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,62,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,48.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,49,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,41,Male,73.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,48,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,25,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Female,,Unknown,Unknown,Retreatment: Others,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Female,33.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Female,57.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,48,Female,28.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,39,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,71,Female,48.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,61,Male,44.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Female,52.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,13.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,30,Female,37.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,64,Male,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,33.0,Negative,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Female,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,64,Female,61.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,46,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Male,65.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Female,25.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Female,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Male,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,9,Male,21.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Female,48.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,45.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,29.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,9,Female,21.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,8,Female,18.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,45.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,40,Female,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Not Applicable,rural,Unknown
+1,24,Male,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Female,53.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,50,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,52,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Male,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Female,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Male,23.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,25,Female,59.0,Negative,Unknown,Unknown,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,31,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,67.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Female,36.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,54,Male,65.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,64,Male,56.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,56,Male,52.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,28,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,37,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,50,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,42,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,43,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,33,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,39,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Female,69.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,33,Male,52.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,41.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,25,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,8,Male,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,69,Male,59.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,38,Male,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Not Applicable,urban,Unknown
+0,11,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,61,Male,60.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Female,3.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,38,Male,40.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,29,Female,40.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,61,Female,67.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,25,Female,40.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,59,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,47,Male,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Female,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,38,Female,45.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,63,Male,60.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,48.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Male,52.0,Positive,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Female,73.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Male,40.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,63,Female,52.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,35,Male,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,33,Female,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,40,Male,57.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,63,Female,44.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,40,Male,55.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,57.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Female,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,7,Male,15.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Male,39.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,37.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,10,Male,20.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,50,Male,58.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,52,Male,65.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,61,Male,40.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Male,,Negative,Non-diabetic,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,70,Male,64.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,44,Male,48.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,51,Male,72.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,7,Male,15.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Male,35.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,61,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,56,Male,63.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,34,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,45.0,Negative,Non-diabetic,Retreatment: Recurrent,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,43,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,52.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,41,Female,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,70.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Female,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Male,62.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,64,Female,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,37,Male,37.0,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,60,Male,49.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Female,,Negative,Non-diabetic,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,63.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,61,Female,51.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Female,36.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,,Negative,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,44,Male,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,49,Female,50.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,31,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,42,Female,78.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Female,37.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,44,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,35,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Male,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,96,Male,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Male,44.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,34,Male,52.0,Unknown,Unknown,Retreatment: Treatment after failure,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,41,Male,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,68,Female,42.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,41.0,Positive,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,49.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,32.0,Negative,Non-diabetic,Unknown,Unknown,Inter-State,1,Not Applicable,urban,Unknown
+1,25,Male,62.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,35,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Male,49.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,37,Male,,Negative,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,29.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,84,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,39,Male,68.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,24,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,41,Male,42.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Male,48.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,66.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Female,29.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Male,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,52,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,46,Male,59.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,57,Male,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,47,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,5,Male,15.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,52.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,50.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,9,Female,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,63,Female,61.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,34,Male,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,84.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,35,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,52,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Male,56.0,Positive,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,10,Male,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,9,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,40,Female,52.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,47,Male,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,41.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,45,Male,62.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,60,Male,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,50.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,46.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,39.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,64,Male,54.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Female,25.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,50,Female,55.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,34,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,54,Male,59.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,50,Male,52.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,77,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Male,60.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,25,Male,48.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Female,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,41.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,43,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Male,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,60,Female,58.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,37,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,28,Male,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,29,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,8,Female,19.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,45.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,38,Male,,Negative,Non-diabetic,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,76.0,Negative,Diabetic,New,Pulmonary,Inter-State,0,Not Applicable,urban,Unknown
+0,38,Female,39.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,27.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,25.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,43,Male,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,11,Male,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,56,Female,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,47,Male,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,70,Male,44.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Male,49.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,66,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Male,52.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,13,Female,,Negative,Non-diabetic,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,52,Male,81.0,Unknown,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,30.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,13,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,28.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,42.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,73,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,43,Male,46.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Female,64.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,47,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,29.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,32,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,25,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,27.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,29.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Male,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,47,Male,65.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,48,Female,40.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Male,52.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Male,29.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,25.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,10,Female,,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,56,Female,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Male,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,34,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Male,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,54.0,Unknown,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,13,Female,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,30,Female,53.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,34,Male,70.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,30.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,58,Female,45.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,49.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Male,,Negative,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,28,Male,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,67,Male,48.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,51,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,46,Female,55.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,39.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,28.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Male,39.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,29.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,49,Male,61.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,6,Female,10.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,66,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Male,45.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,34.0,Unknown,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,48,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,49,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+1,25,Male,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,54.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,36.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,54,Male,75.0,Positive,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,66,Male,,Negative,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Female,32.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,53,Male,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,35,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Female,38.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,45,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,15,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,43.0,Unknown,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,57.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,24,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,34.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,47,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,78,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,33,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Female,32.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,55.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Female,38.0,Negative,Diabetic,New,Pulmonary,Inter-State,0,Not Applicable,urban,Unknown
+1,16,Male,44.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,41,Male,39.0,Negative,Non-diabetic,Retreatment: Treatment after lost to follow up,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Male,51.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Male,154.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Female,35.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,53,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,40,Female,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,37.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,33.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,33,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,39.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,33,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Male,23.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,31,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,36.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Female,55.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,33,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Female,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,58.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Male,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,42,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,40,Female,62.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,32,Female,37.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Male,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,45,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,46,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,63,Male,42.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,14,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,14,Male,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,43,Female,61.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,59.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,51,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,48.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+1,26,Female,47.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,58.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,57,Male,61.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,47,Female,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,41.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,38.0,Negative,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Male,64.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,59.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,25,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,34,Female,75.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Male,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Female,32.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Female,35.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,37,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Female,54.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,73,Male,55.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,43,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,9,Female,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,56,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,38,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,70.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,29.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Female,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,34,Female,51.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,41.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,43,Male,75.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,22,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Male,40.0,Negative,Diabetic,New,Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+0,28,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,40,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Male,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,43.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,36,Male,70.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Male,43.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,12,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Not Applicable,urban,Unknown
+1,41,Male,44.0,Negative,Non-diabetic,Retreatment: Treatment after lost to follow up,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,15,Male,30.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Male,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,29,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,51,Female,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,19.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,52.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,66,Male,53.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,50,Male,41.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,55,Female,40.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+0,23,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,65,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,33,Male,52.0,Negative,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,41,Male,38.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,14,Female,,Unknown,Unknown,Unknown,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,71,Male,56.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,34.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,42,Male,85.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Female,48.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,28,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Male,55.0,Negative,Non-diabetic,Retreatment: Treatment after lost to follow up,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,39,Male,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,27,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,10,Male,,Negative,Non-diabetic,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,45.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,44,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Male,48.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,45,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,9,Male,18.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,46,Female,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,14,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,2,Female,7.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,16,Female,45.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,75,Male,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,9,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,52,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,33.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,60.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,32,Male,,Negative,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Female,55.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,41,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,36,Female,34.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,36.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,23,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,35,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,10,Female,14.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,28.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,57,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,51,Female,48.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,21,Female,49.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,20,Male,70.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,80,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,64,Male,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,3,Male,8.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,20,Female,47.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,53,Male,45.0,Negative,Non-diabetic,Retreatment: Recurrent,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,60,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Male,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,5,Male,12.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,14,Female,25.0,Unknown,Unknown,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Transgender,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Female,53.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,59,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Male,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,27,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,0,Not Applicable,rural,Unknown
+0,15,Male,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,27,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,39,Male,45.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,46,Female,57.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,12,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,55,Male,57.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,13,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,61,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,45,Female,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,37.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,49,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,61,Female,55.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,19,Male,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,56,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,37,Male,49.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,41,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,58,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,61,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,63,Male,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,11,Male,22.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,80.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,32,Male,51.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,40,Male,76.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,30.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,45.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,1,Not Applicable,urban,Unknown
+0,73,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,69,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,38,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Male,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,30.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,38,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,14,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,56.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,26,Female,47.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,30.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,31,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,9,Male,20.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,8,Female,17.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,35,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,53,Female,60.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,23,Female,40.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,39,Male,50.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,35,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,21,Male,42.0,Unknown,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,38,Male,46.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,10,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,29,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,26,Male,65.0,Positive,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Male,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,5,Male,13.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,22,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,39,Male,41.0,Negative,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,56,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,60,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,38,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,26,Female,47.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,19,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,57,Female,45.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,32,Male,37.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,28,Female,56.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,8,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,73,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,17,Male,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,33,Female,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,24,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,58.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,36,Female,36.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,51,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,61,Male,35.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,60,Male,84.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,11,Female,8.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,33,Male,51.0,Negative,Non-diabetic,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Female,35.0,Negative,Unknown,PMDT,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown

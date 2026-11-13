@@ -1,0 +1,638 @@
+Default or not,Age,Gender,Weight,HIV_Status,DiabetesStatus,TypeOfCase,SiteOfDisease,Inter-state/Inter-district enrollment,Microbiologically_Confirmed,KeyPopulation,urban_rural_background,BankDetailsAdded
+0,28,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,17,Male,,Unknown,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,42,Female,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,20,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,18,Female,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,4,Female,12.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,6,Female,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,26,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,42,Female,64.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,44,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,44,Female,32.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,71,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,"Elderly (age >60 years), Tobacco",urban,Unknown
+0,50,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,40,Male,55.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Female,35.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,25,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,24,Male,74.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,41,Female,50.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,"Other, Urban Slum",urban,Unknown
+0,36,Female,84.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,45,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,22,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,71,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Elderly (age >60 years), Urban Slum",urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,21,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,36,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,18,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,20,Male,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,23,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+1,62,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,37,Female,40.0,Unknown,Unknown,Retreatment: Others,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,67,Male,68.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,30,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,23,Female,70.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,40.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,18,Male,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,28,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,62,Male,42.0,Negative,Non-diabetic,Retreatment: Treatment after failure,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,COPD,urban,Unknown
+0,13,Female,32.0,Negative,Non-diabetic,Retreatment: Recurrent,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,15,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,26,Female,48.0,Negative,Non-diabetic,Retreatment: Recurrent,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,26,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,26,Male,52.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,28,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,23,Female,38.0,Negative,Unknown,New,Pulmonary,Inter-State,1,Other,rural,Unknown
+1,28,Female,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,6,Female,15.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,63,Female,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Other, Urban Slum",urban,Unknown
+1,69,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,18,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,70,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,58,Female,55.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,19,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+0,62,Female,40.0,Negative,Diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,4,Male,14.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,32,Female,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,50,Male,46.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,11,Male,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,18,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,12,Female,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,65,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,23,Male,41.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,28,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,22,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+0,23,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,17,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,7,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Miner,urban,Unknown
+0,47,Female,63.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,60,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,9,Female,20.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,18,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,60,Male,37.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,24,Female,,Negative,Non-diabetic,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,46,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Tobacco,urban,Unknown
+1,40,Female,54.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,12,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,46,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,40,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,10,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,64,Male,61.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,34,Female,60.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,16,Male,70.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,17,Male,43.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,20,Female,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,24,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,21,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,1,Female,4.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,30,Male,46.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,48,Male,55.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,24,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+0,51,Male,54.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,40,Female,39.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Diabetes,urban,Unknown
+0,30,Male,31.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,43,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,13,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Migrant,urban,Unknown
+0,28,Female,52.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,8,Male,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,24,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,53,Male,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,17,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Other, Urban Slum",urban,Unknown
+0,40,Female,40.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,45,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+0,14,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,13,Female,25.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,12,Female,27.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,34,Female,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,7,Male,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,68,Female,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Elderly (age >60 years),urban,Unknown
+0,15,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,24,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,22,Female,30.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,42,Male,50.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,24,Female,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,33,Female,49.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,15,Female,53.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,26,Female,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,15,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,32,Female,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,9,Female,21.0,Unknown,Unknown,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,14,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,62,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,64,Male,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,23,Male,41.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,22,Female,33.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Not Applicable,rural,Unknown
+0,16,Female,52.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,,Negative,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,36.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,15,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,17,Female,31.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,13,Female,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,24,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,22,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,60,Female,,Negative,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,50,Male,45.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,62,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Bronchial Asthma,urban,Unknown
+0,35,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,16,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,18,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+0,26,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,69,Male,68.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,33,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,26,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,75,Female,,Unknown,Unknown,New,Unknown,Inter-District,0,Elderly (age >60 years),urban,Unknown
+1,60,Male,100.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,28,Female,40.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,74,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,COPD,urban,Unknown
+0,9,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,59,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,20,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,17,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,30,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+1,68,Female,,Unknown,Unknown,Unknown,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,51,Male,55.0,Negative,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,35.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,16,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,45,Female,40.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,41,Male,67.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,13,Female,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,15,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,50,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+1,53,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,9,Male,28.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,52,Male,50.0,Unknown,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,18,Female,35.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,27,Female,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,26,Male,36.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,33,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,38,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+0,54,Female,50.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,51,Male,67.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,42,Male,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,18,Male,39.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,30,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Migrant,urban,Unknown
+0,22,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,16,Male,64.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,32,Female,31.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,32,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,6,Female,,Negative,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,19,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,13,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Bronchial Asthma,urban,Unknown
+0,32,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,27,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,4,Female,13.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,59,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,17,Male,40.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,10,Female,20.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,7,Female,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,21,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+1,20,Female,46.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,51,Female,56.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,23,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+1,10,Female,29.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Male,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,"Other, Urban Slum",urban,Unknown
+0,16,Female,45.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,55,Male,57.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,16,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,13,Female,28.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,12,Female,21.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Miner,urban,Unknown
+1,50,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,10,Male,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Contact of Known TB Patients,urban,Unknown
+1,25,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,46,Female,53.0,Unknown,Unknown,Retreatment: Recurrent,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,37,Female,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,9,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,17,Male,68.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,"Other, Urban Slum",urban,Unknown
+0,48,Male,58.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,17,Male,40.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,5,Female,14.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,21,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,68,Male,50.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,62,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,17,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,72,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,30,Male,36.0,Positive,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,8,Male,21.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+0,11,Female,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,1,Undernourished / Malnourished (BMI <18.5 kg/m2),rural,Unknown
+1,58,Female,67.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,22,Female,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,2,Female,9.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,63,Female,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Elderly (age >60 years),urban,Unknown
+0,14,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Miner,urban,Unknown
+1,60,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Elderly (age >60 years),urban,Unknown
+1,36,Male,40.0,Negative,Unknown,Retreatment: Others,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,19,Female,57.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,46,Male,48.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,"COVID recovered patients, Other, Tobacco",urban,Unknown
+0,30,Female,61.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,4,Female,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,20,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,COPD,urban,Unknown
+0,48,Female,54.0,Negative,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Male,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Contact of Known TB Patients,urban,Unknown
+0,10,Male,18.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,47,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,19,Female,41.0,Negative,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,18,Female,32.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,50,Male,73.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,41,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,46,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,COPD,urban,Unknown
+0,11,Male,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,35,Female,74.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,23,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,46,Male,79.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,30,Female,40.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,39,Male,56.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,25,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,70,Male,75.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,13,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,10,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,17,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,45,Female,,Unknown,Unknown,New,Unknown,Inter-District,0,Urban Slum,urban,Unknown
+1,28,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,56,Female,,Unknown,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,40,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,20,Male,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,36,Female,68.0,Negative,Unknown,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,16,Female,39.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,22,Female,,Unknown,Unknown,Retreatment: Recurrent,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,10,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,28,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Other, Urban Slum",urban,Unknown
+0,19,Male,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+0,24,Male,42.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,45,Female,62.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,15,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,32,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,16,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,13,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Contact of Known TB Patients, Urban Slum",urban,Unknown
+1,23,Female,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,29,Female,57.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,"Other, Urban Slum",urban,Unknown
+1,43,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,20,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,42,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,21,Male,50.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,24,Female,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,12,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,19,Female,75.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,13,Female,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,32,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Liver Impairment,urban,Unknown
+1,25,Female,42.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,17,Female,48.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,11,Female,24.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,13,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,31,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+0,61,Male,59.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,12,Female,22.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,1,Urban Slum,rural,Unknown
+1,20,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,64,Male,45.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,13,Female,26.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Other,rural,Unknown
+0,13,Female,30.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,32,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,16,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,25,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,8,Female,16.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,36,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Female,40.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,25,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+1,42,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,11,Female,27.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,18,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,19,Male,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,23,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Tobacco, Urban Slum",urban,Unknown
+1,45,Female,53.0,Unknown,Unknown,Unknown,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,32,Male,64.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,5,Female,12.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,27,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,11,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,16,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,34,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,15,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,17,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Miner,urban,Unknown
+1,22,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Migrant,urban,Unknown
+1,9,Male,,Negative,Unknown,New,Unknown,Inter-District,0,Urban Slum,urban,Unknown
+1,9,Male,17.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,30,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,68,Male,60.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,29,Male,47.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,81,Male,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Elderly (age >60 years),urban,Unknown
+0,13,Male,29.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,55,Male,60.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Male,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,13,Female,36.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,37,Female,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,48,Male,52.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,45,Male,56.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,41,Male,58.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,12,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,20,Female,44.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,49,Male,54.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,12,Female,27.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,62,Female,58.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,7,Female,17.0,Negative,Unknown,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,25,Female,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Lactating mother,rural,Unknown
+0,17,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,29,Female,32.0,Negative,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,42,Female,65.0,Negative,Diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,13,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+1,29,Female,44.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,14,Female,51.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,3,Female,15.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,19,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,55,Male,59.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,41,Male,58.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,50.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,30,Female,45.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,3,Male,11.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,40,Female,43.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,26,Male,54.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,23,Female,63.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,32,Female,58.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,13,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,27,Male,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,4,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,31,Female,45.0,Positive,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,35,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Contact of Known TB Patients,rural,Unknown
+0,22,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,32,Male,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,42,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,26,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,15,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,20,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,49,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,46,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,70,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Elderly (age >60 years),urban,Unknown
+1,3,Female,11.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Miner, Other",urban,Unknown
+0,21,Male,78.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,40,Female,43.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,20,Male,,Unknown,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,28.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Contact of Known TB Patients,urban,Unknown
+0,18,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,"Contact of Known TB Patients, Urban Slum",urban,Unknown
+0,24,Male,76.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,74,Female,,Negative,Non-diabetic,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,22,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,60,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,COVID recovered patients,urban,Unknown
+0,19,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,27,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,46,Female,48.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,40,Male,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,29,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,22,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,15,Female,34.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,42,Female,90.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,14,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,14,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,36,Male,86.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,36,Male,60.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,23,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,49,Male,75.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,4,Male,13.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,20,Female,54.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,24,Female,58.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,12,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,11,Male,34.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,19,Male,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,48,Female,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,35,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,48,Male,58.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,13,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Miner,urban,Unknown
+1,33,Male,71.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,43,Male,53.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Miner,urban,Unknown
+0,38,Male,56.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,24,Male,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+1,39,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,26,Female,39.0,Negative,Non-diabetic,Unknown,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,55,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,20,Female,36.0,Unknown,Unknown,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,42,Female,41.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,16,Female,35.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,73,Female,59.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,20,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,24,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"COVID recovered patients, Other",urban,Unknown
+0,51,Female,51.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Diabetes,urban,Unknown
+1,20,Female,38.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,24,Male,40.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,39,Male,45.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+1,25,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,20,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,75,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+1,25,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Male,40.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+0,35,Female,64.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+0,13,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Other, Urban Slum",urban,Unknown
+0,13,Male,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,24,Female,,Unknown,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+1,38,Female,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,17,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,12,Female,29.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,30,Female,48.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,13,Male,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,13,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,50,Male,63.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,30,Male,44.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,42,Male,44.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,50,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,21,Female,46.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,40,Male,55.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,20,Male,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-State,0,Other,rural,Unknown
+0,12,Female,27.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,67,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,69,Male,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,61,Male,40.0,Unknown,Unknown,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Male,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,50,Male,,Negative,Unknown,Retreatment: Others,Unknown,Inter-District,0,Other,urban,Unknown
+0,53,Male,58.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Diabetes,urban,Unknown
+0,6,Male,15.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,38,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,85,Female,62.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,52,Female,40.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,22,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,50,Female,55.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,24,Male,39.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,16,Female,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,36,Female,36.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+1,18,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,12,Female,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,41,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,13,Female,35.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,47,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,15,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+0,15,Male,63.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,20,Female,44.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,18,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,25,Male,49.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,66,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Tobacco, Urban Slum",urban,Unknown
+0,30,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,9,Male,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Miner,urban,Unknown
+1,33,Female,62.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,17,Female,38.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,35,Female,64.0,Negative,Diabetic,New,Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+0,15,Female,49.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,23,Female,63.0,Negative,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,17,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,30,Female,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,19,Male,45.0,Unknown,Unknown,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,10,Female,21.0,Negative,Unknown,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,22,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,65,Male,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Elderly (age >60 years),urban,Unknown
+0,9,Male,13.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,40,Male,48.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,37.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,21,Male,,Unknown,Unknown,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+0,45,Female,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,62,Male,52.0,Unknown,Unknown,Retreatment: Recurrent,Unknown,Inter-District,1,Not Applicable,urban,Unknown
+0,35,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,22,Female,39.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+1,47,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,7,Male,23.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,30,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,20,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,18,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,45.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,60,Female,8.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,21,Female,53.0,Negative,Non-diabetic,Retreatment: Others,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,74,Male,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,40,Female,37.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,39,Female,35.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,12,Male,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,7,Male,17.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Person exposed to indoor air pollution,urban,Unknown
+1,19,Male,52.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,14,Female,26.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,54,Male,58.0,Negative,Diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,14,Male,41.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Miner,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,58,Male,,Negative,Unknown,New,Unknown,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+0,32,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,30,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,20,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,22,Female,50.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,34,Female,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,16,Male,48.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+0,20,Male,60.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,12,Female,41.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Miner,urban,Unknown
+1,28,Female,48.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,15,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,19,Male,78.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,48,Male,60.0,Negative,Diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,53.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,8,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,14,Female,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+0,28,Male,42.0,Negative,Non-diabetic,Unknown,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,42,Male,65.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Migrant,urban,Unknown
+0,53,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Person exposed to indoor air pollution,urban,Unknown
+1,18,Female,38.0,Negative,Unknown,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,22,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,14,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,78,Male,76.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Other,urban,Unknown
+1,23,Female,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,28,Male,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,11,Female,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,"Other, Person exposed to indoor air pollution",urban,Unknown
+0,29,Female,53.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,17,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,24,Male,52.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Tobacco,urban,Unknown
+0,25,Male,48.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,18,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+0,14,Female,30.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Miner,urban,Unknown
+0,38,Female,66.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Hypertensive,urban,Unknown
+0,50,Male,64.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,14,Female,33.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,14,Male,32.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,19,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,7,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,37,Male,,Negative,Non-diabetic,New,Unknown,Inter-District,0,Not Applicable,urban,Unknown
+1,2,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,38,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Urban Slum,urban,Unknown
+1,19,Female,40.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,19,Female,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,15,Male,40.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,57,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,22,Female,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,11,Male,38.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,1,Miner,urban,Unknown
+1,14,Male,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,22,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,1,Contact of Known TB Patients,rural,Unknown
+0,47,Female,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+1,31,Female,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,32,Male,60.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,"Other, Urban Slum",urban,Unknown
+1,9,Male,25.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Male,45.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,27,Male,54.0,Unknown,Unknown,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,45,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+0,11,Female,20.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,19,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,36,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Tobacco,urban,Unknown
+1,16,Male,64.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,29,Male,50.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,9,Female,27.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,62,Female,55.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,23,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+1,29,Female,58.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,56,Male,48.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,10,Female,18.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,36,Male,40.0,Negative,Diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,18,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,35,Female,35.0,Negative,Non-diabetic,Retreatment: Others,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,16,Female,36.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,20,Female,37.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,38,Male,,Negative,Unknown,New,Unknown,Inter-District,0,Other,urban,Unknown
+0,17,Female,42.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,6,Female,35.0,Negative,Unknown,Unknown,Pulmonary,Inter-District,1,Other,urban,Unknown
+1,35,Male,51.0,Negative,Non-diabetic,New,Pulmonary,Inter-State,0,Contact of Known TB Patients,rural,Unknown
+1,28,Female,43.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,34,Female,70.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,14,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+0,5,Male,15.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,58,Female,47.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Elderly (age >60 years),urban,Unknown
+1,36,Male,,Negative,Unknown,Retreatment: Others,Unknown,Inter-State,1,Tobacco,rural,Unknown
+0,27,Male,53.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,32,Female,61.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,28,Male,46.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Tobacco,urban,Unknown
+0,20,Male,50.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,48,Male,,Unknown,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,66,Male,38.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,27,Male,64.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,14,Female,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,18,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,12,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Urban Slum,urban,Unknown
+1,45,Male,42.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Migrant, Urban Slum",urban,Unknown
+1,15,Female,35.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Not Applicable,urban,Unknown
+0,18,Female,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,23,Female,,Negative,Unknown,Retreatment: Others,Unknown,Inter-District,0,Other,urban,Unknown
+1,19,Female,50.0,Negative,Unknown,Retreatment: Others,Extra Pulmonary,Inter-District,1,"Migrant, Other",urban,Unknown
+1,21,Female,,Unknown,Unknown,New,Unknown,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+0,8,Male,25.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,11,Female,35.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Other,urban,Unknown
+0,53,Male,65.0,Negative,Non-diabetic,Retreatment: Recurrent,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,20,Female,34.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,68,Male,58.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,"Elderly (age >60 years), Substance abuse (alcoholic/ intravenous drug users), Tobacco, Urban Slum",urban,Unknown
+0,24,Male,40.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,47,Male,48.0,Negative,Unknown,New,Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+0,30,Male,47.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,11,Female,21.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,60,Male,49.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,45,Male,40.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,1,Contact of Known TB Patients,urban,Unknown
+1,27,Female,60.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Other,urban,Unknown
+0,24,Female,39.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,20,Male,45.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Other,urban,Unknown
+1,39,Male,45.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,1,Not Applicable,urban,Unknown
+1,11,Female,24.0,Negative,Unknown,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+0,26,Male,46.0,Negative,Non-diabetic,New,Extra Pulmonary,Inter-District,0,Urban Slum,urban,Unknown
+1,16,Male,39.0,Unknown,Unknown,New,Extra Pulmonary,Inter-District,1,Urban Slum,urban,Unknown
+1,60,Female,,Negative,Unknown,New,Unknown,Inter-District,1,Other,urban,Unknown
+0,18,Male,57.0,Negative,Non-diabetic,New,Pulmonary,Inter-District,0,Contact of Known TB Patients,urban,Unknown
